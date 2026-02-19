@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>✅ My Todo List</h1>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </header>
+
+        <!-- Add Todo Form -->
+        <div class="add-todo">
+            <input type="text" id="todoInput" placeholder="What needs to be done?" autocomplete="off">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+            <div class="progress-info">
+                <span id="progressText">0 of 0 completed</span>
+                <span id="progressPercent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="clear-completed" id="clearCompleted">Clear Completed</button>
+        </div>
+
+        <!-- Todo List -->
+        <ul class="todo-list" id="todoList"></ul>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState">
+            <p>📝 No todos yet!</p>
+            <p>Add a task to get started</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <span id="totalTodos">0 total tasks</span>
+            <span id="activeTodos">0 active</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
